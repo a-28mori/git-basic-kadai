@@ -1,2 +1,21 @@
-
-こんにちは、世界！
+asu@asunoMacBook-Air ~ % mkdir git_challenge
+asu@asunoMacBook-Air ~ % cd ~/git_challenge
+asu@asunoMacBook-Air git_challenge % git init
+Initialized empty Git repository in /Users/asu/git_challenge/.git/
+asu@asunoMacBook-Air git_challenge % echo "Hello, world!" > hello_world.txt
+dquote> 
+asu@asunoMacBook-Air git_challenge % echo `Hello, world!` > hello_world.txt
+zsh: command not found: Hello,
+asu@asunoMacBook-Air git_challenge % git add hello_world.txt
+git commit -m "hello_world.txtを追加"
+[main (root-commit) f2dcb0b] hello_world.txtを追加
+ 1 file changed, 1 insertion(+)
+ create mode 100644 hello_world.txt
+asu@asunoMacBook-Air git_challenge % echo "こんにちは、世界！" >> hello_world.txt
+asu@asunoMacBook-Air git_challenge % git add hello_world.txt
+git commit -m "日本語訳を追記"
+[main cbc3b44] 日本語訳を追記
+ 1 file changed, 1 insertion(+)
+asu@asunoMacBook-Air git_challenge % git log --oneline -- hello_world.txt
+cbc3b44 (HEAD -> main) 日本語訳を追記
+f2dcb0b hello_world.txtを追加
